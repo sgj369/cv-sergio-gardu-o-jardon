@@ -62,6 +62,11 @@
         <i class="fa-solid fa-share-nodes"></i>
       </button>
 
+      <button id="sound-toggle-btn" class="sound-toggle-button" title="Sonidos de interfaz activados (clic para silenciar)" aria-label="Sonidos de interfaz activados (clic para silenciar)" aria-pressed="true">
+        <i class="fa-solid fa-volume-high icon-sound-on" aria-hidden="true"></i>
+        <i class="fa-solid fa-volume-xmark icon-sound-off" aria-hidden="true"></i>
+      </button>
+
       <div class="avatar" title="Clic para QR" id="avatar-container">
         <img id="avatar-img" src="img/perfil.webp" alt="Sergio Garduño Jardón" width="120" height="120"
           loading="eager" />
@@ -185,6 +190,8 @@
 
   <!-- particles.js -->
   <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <!-- Sonidos de interfaz (Web Audio API) -->
+  <script src="js/ui-sounds.js" defer></script>
   <!-- Lógica de la tarjeta digital -->
   <script src="js/td.js" defer></script>
 

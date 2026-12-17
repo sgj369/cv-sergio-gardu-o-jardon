@@ -477,6 +477,48 @@
 }
 
 /* ---------------------------------------------------------------
+   12b. BOTÓN TOGGLE DE SONIDOS DE INTERFAZ
+   --------------------------------------------------------------- */
+.side-navbar #sound-toggle-btn {
+    background: none;
+    border: none;
+    color: var(--fg);
+    font-size: 1.2em;
+    cursor: pointer;
+    padding: 10px 23px;
+    transition: opacity 0.2s ease, color 0.2s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.side-navbar #sound-toggle-btn:hover {
+    opacity: 0.8;
+}
+
+.side-navbar #sound-toggle-btn:focus-visible {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: -2px;
+}
+
+#sound-toggle-btn .icon-sound-on {
+    display: inline;
+}
+
+#sound-toggle-btn .icon-sound-off {
+    display: none;
+}
+
+#sound-toggle-btn.is-muted .icon-sound-on {
+    display: none;
+}
+
+#sound-toggle-btn.is-muted .icon-sound-off {
+    display: inline;
+    opacity: 0.65;
+}
+
+/* ---------------------------------------------------------------
    10. BANDERAS DEL SELECTOR DE IDIOMA
    --------------------------------------------------------------- */
 .lang-switcher {

@@ -63,6 +63,12 @@
       <i class="fa-solid fa-sun icon-sun"></i>
     </button>
 
+    <!-- Botón Sonidos de interfaz -->
+    <button id="sound-toggle-btn" title="Sonidos de interfaz activados (clic para silenciar)" aria-label="Sonidos de interfaz activados (clic para silenciar)" aria-pressed="true">
+      <i class="fa-solid fa-volume-high icon-sound-on" aria-hidden="true"></i>
+      <i class="fa-solid fa-volume-xmark icon-sound-off" aria-hidden="true"></i>
+    </button>
+
     <!-- Selector de idioma -->
     <div class="lang-switcher" role="group" aria-label="Selector de idioma">
       <button onclick="translatePage('es')" id="flag-es" class="active" title="Español" aria-label="Cambiar idioma a Español">
@@ -689,6 +695,8 @@
       }
     });
   </script>
+  <!-- Sonidos de interfaz (Web Audio API) -->
+  <script src="js/ui-sounds.js" defer></script>
   <!-- Lógica principal del portafolio -->
   <script src="js/index.js" defer></script>
 

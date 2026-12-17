@@ -1476,7 +1476,8 @@ footer.is-visible { opacity: 1; transform: translateY(0); }
     align-items: center;
   }
 
-  #theme-toggle-btn {
+  #theme-toggle-btn,
+  .side-navbar #sound-toggle-btn {
     padding: 10px 0;
     width: calc(100% - 1px);
     display: flex;

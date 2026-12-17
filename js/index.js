@@ -226,6 +226,9 @@ function translatePage(lang) {
 
   document.getElementById('flag-es')?.classList.toggle('active', lang === 'es');
   document.getElementById('flag-en')?.classList.toggle('active', lang === 'en');
+  if (window.UISounds && typeof window.UISounds.updateToggleUI === 'function') {
+    window.UISounds.updateToggleUI();
+  }
 }
 
 // Exposición global para los botones inline onclick="translatePage('es')"
@@ -440,6 +443,9 @@ function setupAvatarFlip() {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
       toggleAvatar();
+      if (window.UISounds && typeof window.UISounds.whoosh === 'function') {
+        window.UISounds.whoosh('open');
+      }
     }
   });
 }
