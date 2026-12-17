@@ -173,8 +173,7 @@ body.loaded {
    7. BOTÓN COPIAR (IZQUIERDA) Y COMPARTIR (DERECHA)
    --------------------------------------------------------------- */
 .copy-link-button,
-.share-button,
-.sound-toggle-button {
+.share-button {
     position: absolute;
     top: 15px;
     width: 40px;
@@ -200,25 +199,19 @@ body.loaded {
     right: 15px;
 }
 
-.sound-toggle-button {
-    top: 63px;
-    right: 15px;
-}
-
-.sound-toggle-button.is-muted {
-    opacity: 0.72;
+.header-card #sound-toggle-btn {
+    top: 67px;
+    right: 9px;
 }
 
 .copy-link-button:hover,
-.share-button:hover,
-.sound-toggle-button:hover {
+.share-button:hover {
     background: rgba(255, 255, 255, 0.2);
     transform: scale(1.1);
 }
 
 .copy-link-button:focus-visible,
-.share-button:focus-visible,
-.sound-toggle-button:focus-visible {
+.share-button:focus-visible {
     outline: 3px solid color-mix(in srgb, currentColor 65%, transparent);
     outline-offset: 2px;
 }

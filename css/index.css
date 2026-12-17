@@ -293,6 +293,7 @@ aside .card:nth-of-type(3) > div:first-child   { color: var(--accent-gold); font
   align-items: center;
   gap: 15px;
   padding: 25px 20px;
+  overflow: visible;
 }
 
 .main-header-card::after {
@@ -1476,13 +1477,17 @@ footer.is-visible { opacity: 1; transform: translateY(0); }
     align-items: center;
   }
 
-  #theme-toggle-btn,
-  .side-navbar #sound-toggle-btn {
+  #theme-toggle-btn {
     padding: 10px 0;
     width: calc(100% - 1px);
     display: flex;
     justify-content: center;
     align-items: center;
+  }
+
+  .main-header-card #sound-toggle-btn {
+    top: 62px;
+    right: 9px;
   }
 
   .lang-switcher {

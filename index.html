@@ -26,8 +26,8 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <!-- Estilos externos -->
-  <link rel="stylesheet" href="css/index.css" />
-  <link rel="stylesheet" href="css/theme-toggle.css" />
+  <link rel="stylesheet" href="css/index.css?v=20261217" />
+  <link rel="stylesheet" href="css/theme-toggle.css?v=20261217" />
 
   <!-- PWA Manifest -->
   <link rel="manifest" href="manifest.json" />
@@ -61,12 +61,6 @@
     <button id="theme-toggle-btn" title="Cambiar tema" aria-label="Alternar entre modo oscuro y claro">
       <i class="fa-solid fa-moon icon-moon"></i>
       <i class="fa-solid fa-sun icon-sun"></i>
-    </button>
-
-    <!-- Botón Sonidos de interfaz -->
-    <button id="sound-toggle-btn" title="Sonidos de interfaz activados (clic para silenciar)" aria-label="Sonidos de interfaz activados (clic para silenciar)" aria-pressed="true">
-      <i class="fa-solid fa-volume-high icon-sound-on" aria-hidden="true"></i>
-      <i class="fa-solid fa-volume-xmark icon-sound-off" aria-hidden="true"></i>
     </button>
 
     <!-- Selector de idioma -->
@@ -175,6 +169,11 @@
 
           <button id="share-button-main" class="share-button" title="Compartir Portafolio" aria-label="Compartir enlace al portafolio">
             <i class="fa-solid fa-share-nodes"></i>
+          </button>
+
+          <button id="sound-toggle-btn" type="button" class="sound-toggle-btn" title="Sonidos de interfaz activados (clic para silenciar)" aria-label="Sonidos de interfaz activados (clic para silenciar)" aria-pressed="true">
+            <i class="fa-solid fa-volume-high icon-sound-on" aria-hidden="true"></i>
+            <i class="fa-solid fa-volume-xmark icon-sound-off" aria-hidden="true"></i>
           </button>
 
           <div>
